@@ -189,7 +189,5 @@ Keep the notebook as the reproducible analysis source. Reports should summarise 
 - The model is intended for learning and portfolio demonstration, not individual-level decisions.
 
 ## Author
-
-**[Your Name]**
-
+-Author: NC Chandrakant GitHub: (https://github.com/chandrakant-nc) LinkedIn: (https://www.linkedin.com/in/nc-chandrakant-743688272/)
 This repository is part of my Data Analytics and Machine Learning portfolio.
